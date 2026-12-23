@@ -2,7 +2,7 @@
 {
     public class UserToken
     {
-        public int UserToken_KeyId { get; set; }
+        public Guid UserToken_KeyId { get; set; }
 
         public string UserToken_AccessToken { get; set; }
 
@@ -19,6 +19,6 @@
         // Foreign Key
         public int UserToken_FK_Id { get; set; }
 
-        public User User { get; set; }
+        public Users User { get; set; }
     }
 }

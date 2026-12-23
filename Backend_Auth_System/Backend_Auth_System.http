@@ -4,6 +4,10 @@ GET {{Backend_Auth_System_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+### Get List of Users
+GET {{Backend_Auth_System_HostAddress}}/api/v1/users
 
-GET {{Backend_Auth_System_HostAddress}}/v1/api/User/get-all-users
+
+### Login User
+POST {{Backend_Auth_System_HostAddress}}/api/v1/signin
 

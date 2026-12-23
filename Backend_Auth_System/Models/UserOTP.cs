@@ -2,7 +2,7 @@
 {
     public class UserOTP
     {
-        public int UserOTP_KeyId { get; set; }
+        public Guid UserOTP_KeyId { get; set; }
 
         public string UserOTP_Value { get; set; }
 
@@ -17,6 +17,6 @@
         // Foreign Key
         public int User_FK_Id { get; set; }
 
-        public User User { get; set; }
+        public Users User { get; set; }
     }
 }
